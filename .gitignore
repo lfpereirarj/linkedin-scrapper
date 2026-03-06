@@ -1,0 +1,34 @@
+# Credenciais e secrets
+credentials.json
+*.png
+*.json
+!package.json
+
+# Ambiente virtual Python
+venv/
+env/
+.env
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Playwright
+/playwright/.cache/
+test-results/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
